@@ -13,3 +13,8 @@
 /* Keep directory controls and results visible early. */
 @media(min-width:651px){.programme-hero{padding-top:130px;padding-bottom:48px}.programme-hero h1{font-size:clamp(3.8rem,6.2vw,6.6rem)}.programme-hero h1 br{display:none}.programme-hero h1 br:after{content:" "}.programme-hero .program-back{margin-bottom:20px}.programme-hero .kicker{margin-bottom:20px}}
 @media(max-width:650px){.hero h1{font-size:clamp(3.2rem,12.5vw,6.7rem)}}
+
+/* Preserve an expressive two-line hero for the longer brand statement. */
+.hero h1.hero-statement{font-size:clamp(3rem,7.95vw,8.6rem);line-height:.98;letter-spacing:-.067em}
+@media(max-width:650px){.hero h1.hero-statement{font-size:clamp(2.85rem,9.2vw,4.9rem);line-height:1.03;letter-spacing:-.06em}}
+@media(max-width:360px){.hero h1.hero-statement{font-size:2.65rem}}

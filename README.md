@@ -1,4 +1,4 @@
-# FaveFund — Fund for what's next.
+# FaveFund — We build technology. We back ambition.
 
 Commercial website prepared for favefund.co. This static site is separate from the nonprofit website at favefund.org.
 
